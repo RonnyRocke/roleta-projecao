@@ -39,3 +39,4 @@ O projeto conta com uma interface moderna, animações, efeitos visuais, sistema
 ## 📌 Objetivo
 
 Proporcionar uma ferramenta simples, visual e interativa para realização de sorteios e ações de reconhecimento, trazendo uma experiência mais envolvente para os participantes.
+# roleta-projecao
