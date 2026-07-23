@@ -1,7 +1,7 @@
 # 🎡 Roleta de Premiação
 
 **🔗 Acesse o projeto:**
-https://roleta-premiada-projecao.netlify.app/
+https://roleta-projecao.netlify.app/
 
 A **Roleta de Premiação** é uma aplicação web desenvolvida para tornar sorteios mais organizados, rápidos e envolventes. O sistema pode ser utilizado em campanhas internas, eventos corporativos, treinamentos, ações de incentivo ou qualquer situação em que seja necessário realizar sorteios de forma simples e transparente.
 
